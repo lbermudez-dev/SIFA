@@ -10,6 +10,7 @@
   <h1>Dashboard</h1>
   <p>Bienvenido, <?= htmlspecialchars($user['full_name'] ?? ''); ?> ✅</p>
 
+ <p>Test de GIt , ✅</p>
  
   <a href="<?= BASE_URL ?>/logout">Cerrar sesión</a>
 </body>
